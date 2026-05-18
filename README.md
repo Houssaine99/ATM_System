@@ -1,6 +1,6 @@
 # 🏧 ATM System
 
-A console-based ATM simulation built in **C++**, fully integrated with the [Bank System](../Bank_System) project. The ATM reads client data directly from the Bank System's data files, allowing real-time interaction with actual bank accounts — making both systems work as a unified banking ecosystem.
+A console-based ATM simulation built in **C++**, fully integrated with the [Bank System](https://github.com/Houssaine99/Bank_System-Full-.git) project. The ATM reads client data directly from the Bank System's data files, allowing real-time interaction with actual bank accounts — making both systems work as a unified banking ecosystem.
 
 ---
 
